@@ -1,0 +1,3 @@
+Maandag
+Woensdag
+Vrijdag
